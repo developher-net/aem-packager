@@ -62,7 +62,7 @@
     "standard": "^17.0.0"
   },
   "dependencies": {
-    "command-line-args": "^5.1.1",
+    "command-line-args": "^6.0.1",
     "maven": "^5.0.0",
     "read-config-file": "^6.0.0"
   },
